@@ -6,7 +6,7 @@ author_profile: false
 share: false
 ---
 
-**BusCrew**는 799번 노선 버스 승무원을 위한 근무 캘린더 앱입니다.
+**BusCrew**는 버스 승무원을 위한 근무 캘린더 앱입니다. 처음 실행할 때 노선을 선택합니다.
 날짜별 순번과 오전·오후 근무, 회차별 출발 시간, 기상·출발 알람, 월별 정산(예상 급여)을 제공합니다.
 
 ## 문의
@@ -37,7 +37,7 @@ iPhone 설정 > BusCrew에서 알림(알람) 권한이 켜져 있는지, 앱 설
 
 ## Support (English)
 
-BusCrew is a work-schedule calendar for bus drivers on route 799. It shows each day's shift order, morning/afternoon shift and departure times, sets wake-up and departure alarms, and estimates monthly pay.
+BusCrew is a work-schedule calendar for bus drivers. You choose your route on first launch. It shows each day's shift order, morning/afternoon shift and departure times, sets wake-up and departure alarms, and estimates monthly pay.
 
 For questions or problems, contact [soolbe@gmail.com](mailto:soolbe@gmail.com).
 
