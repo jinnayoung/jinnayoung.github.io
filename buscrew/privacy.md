@@ -8,71 +8,95 @@ share: false
 
 시행일: 2026년 12월 12일
 
-BusCrew(이하 '앱')와 가족용 앱 'BusCrew 가족'은 회원가입·로그인이 없습니다. 근무 정보는 기본적으로 기기 안에만 저장되며, 사용자가 아래 기능을 직접 사용할 때에만 필요한 정보를 개발자가 운영하는 서버로 보냅니다.
+이 방침은 **BusCrew**(기사님 앱)와 **BusCrew 가족**(가족 앱)에 함께 적용됩니다. 두 앱 모두 회원가입·로그인이 없습니다. 근무 정보는 기본적으로 기기 안에만 저장되며, 사용자가 아래 기능을 직접 사용할 때만 해당 정보가 BusCrew 서버로 전송됩니다.
+
+- 사진으로 노선 시간표 등록
+- 노선 받기
+- 가족 공유
 
 ## 1. 기기에 저장되는 정보
 
-아래 정보는 **사용자의 기기 안에만** 저장됩니다. 앱을 삭제하면 함께 삭제됩니다.
+아래 정보는 **사용자의 기기 안에만** 저장되며, 3항의 가족 공유를 켜지 않는 한 전송되지 않습니다.
 
 - 이름(표시용), 노선, 근무 타입, 순번, 휴무 요일 등 근무 설정
 - 날짜별 수정 내용(연차, 휴무, 순번 조정), 메모, 차량번호
-- 알람 설정
-- 정산 설정(휴무 요일, 통상시급, 무사고포상 금액)
+- 알람 설정, 정산 설정(휴무 요일, 통상시급, 무사고포상 금액)
 
-## 2. 서버로 보내는 정보
+앱을 삭제하면 위 정보도 함께 삭제됩니다.
 
-다음 기능을 사용할 때에만 개발자가 운영하는 서버로 정보를 보냅니다.
+## 2. 사진으로 노선 시간표 등록 (BusCrew)
 
-**노선 시간표 사진 등록**
-- 보내는 정보: 사용자가 고른 시간표 사진, 노선 번호, 올린 사람 이름(선택 입력)
-- 사진은 시간표를 읽기 위해 **OpenAI**의 API로 전달되어 분석되며, 개발자의 서버에는 사진을 저장하지 않습니다. OpenAI의 처리 방식은 [OpenAI 개인정보처리방침](https://openai.com/policies/privacy-policy)을 참고하세요.
-- 분석된 시간표는 관리자 검토를 거쳐 승인되면 같은 노선의 다른 사용자에게 제공됩니다.
+'광고 제거' 구입자는 버스 시간표 사진으로 노선 시간표를 등록할 수 있습니다. 처음 사용할 때 앱에서 동의를 받습니다.
 
-**가족 공유**
-- 보내는 정보: 기사님 이름(별칭), 노선, 오늘부터 일정 기간의 근무 일정(근무 타입, 순번, 출발 시간, 휴무·연차). 메모와 차량번호는 '메모 공유'·'차량번호 공유'를 켰을 때에만 보냅니다.
-- 공유 일정은 기사님이 초대한 가족만 볼 수 있습니다. 가족 앱에서는 가족이 정한 표시 이름(예: 엄마)과 마지막으로 일정을 본 시각을 저장합니다.
-- 기사님이 공유를 중지하면 서버의 공유 일정과 가족 연결이 즉시 삭제됩니다. 기사님 앱에서 **180일 동안 일정이 갱신되지 않으면** 자동으로 삭제됩니다.
+- **사진 분석**: 사용자가 고른 시간표 사진(최대 4장)은 BusCrew 서버를 거쳐 **OpenAI**(미국 AI 서비스)로 전송됩니다. OpenAI가 글자를 읽어 시간표로 바꿉니다.
+  - BusCrew 서버는 사진을 저장하지 않습니다.
+  - OpenAI는 API로 받은 데이터를 AI 학습에 사용하지 않습니다. 남용 방지를 위해 최대 30일 보관한 뒤 삭제할 수 있습니다([OpenAI 개인정보처리방침](https://openai.com/policies/privacy-policy)).
+  - 얼굴이나 개인정보가 담긴 사진은 고르지 마세요.
+- **분석 결과**: 사용자가 저장할 수 있도록 서버에 24시간 보관한 뒤 삭제합니다.
+- **노선 등록**: 저장하면 다음 정보가 서버에 등록됩니다.
+  - 시간표, 요일별 운행 대수, 설정의 이름(별칭), 기기 식별값
+  - 관리자가 확인해 승인한 노선의 시간표는 다른 사용자도 받을 수 있습니다. 이름과 기기 식별값은 공개되지 않습니다.
+  - 등록한 노선은 관리자가 삭제하거나 사용자가 삭제를 요청할 때까지 보관됩니다.
+- **구입 확인**: 사진 분석을 요청할 때 '광고 제거' 거래 정보(Apple이 서명한 거래 내역)를 함께 보냅니다. 구입 여부 확인과 하루 사용량 제한에만 사용합니다. 결제는 Apple이 처리하며, 앱과 서버는 카드 등 결제 정보에 접근하지 않습니다.
+- **이용 기록**: 남용 방지와 비용 관리를 위해 분석 요청 기록을 보관합니다. 기기 식별값, 노선 번호, 시각, 사진 수, AI 사용량이 포함됩니다.
 
-**기기 확인과 구입 확인**
-- 서버를 정상적인 앱에서만 사용할 수 있도록 Apple App Attest로 만든 기기 키를 사용합니다. 이 키는 개인을 식별하지 않으며, 요청 횟수 제한과 위 기능 제공에만 사용합니다.
-- 시간표 사진 등록은 '광고 제거' 구입자만 사용할 수 있어, Apple이 서명한 구입 증명을 함께 보냅니다. 서버는 구입 여부를 확인하고, 하루 사용 횟수 관리를 위해 구입 거래 번호만 저장합니다. 결제 정보는 받지 않습니다.
+## 3. 가족 공유 (BusCrew · BusCrew 가족)
 
-서버로 보낸 정보는 위 목적으로만 사용하며 판매하거나 광고에 사용하지 않습니다.
+기사님이 BusCrew 설정에서 가족 공유를 켜면, 초대 코드를 받은 가족이 BusCrew 가족 앱으로 근무 일정을 볼 수 있습니다.
 
-## 3. 광고(Google AdMob)
+- **기사님 앱이 서버에 보내는 정보**:
+  - 이름(별칭), 노선
+  - 날짜별 근무 일정(지난달부터 3개월 뒤까지의 순번, 근무 타입, 휴무·연차 여부, 출발 시간)
+  - 메모와 차량번호는 '함께 보여 주기'를 켠 경우에만 보냅니다.
+- **가족 앱이 서버에 보내는 정보**:
+  - 가족이 입력한 이름(예: 엄마)
+  - 마지막으로 일정을 본 시각
+  - 가족 앱은 기기 안(키체인)에 접속용 토큰을 저장합니다. 서버에는 이 토큰을 알아볼 수 없게 바꾼 값(해시)만 저장됩니다.
+- **볼 수 있는 사람**: 기사님이 초대한 가족만 볼 수 있습니다. 초대 코드는 24시간 뒤 만료됩니다. 기사님은 보는 가족을 언제든 내보낼 수 있습니다.
+- **보관 기간**: 기사님이 가족 공유를 끄면 서버의 일정과 가족 목록이 즉시 삭제됩니다. **180일 동안 갱신되지 않은 공유**도 자동으로 삭제됩니다.
 
-앱은 무료로 제공되며, 화면 하단에 Google AdMob 광고를 표시합니다. 광고를 표시하고 성과를 측정하기 위해 Google이 다음 정보를 수집할 수 있습니다.
+## 4. 기기 인증 (App Attest)
+
+서버를 보호하기 위해, 서버에 요청할 때 Apple의 App Attest로 정품 앱인지 확인합니다. 이때 만들어지는 기기별 키 식별값을 서버에 저장합니다. 이 값은 사진 분석, 노선 등록, 가족 공유 요청이 같은 기기에서 왔는지 구분하는 데만 쓰입니다. 광고나 추적에는 쓰이지 않습니다.
+
+## 5. 광고 (Google AdMob)
+
+두 앱은 화면 하단에 Google AdMob 광고를 표시합니다. 광고를 표시하고 성과를 측정하기 위해 Google이 다음 정보를 수집할 수 있습니다.
 
 - 기기 정보(기종, OS 버전), 광고 식별에 필요한 기기 내 식별자
 - IP 주소로 추정한 대략적인 위치
 - 광고 노출·클릭 등 광고와의 상호작용, 오류 진단 정보
 
-앱은 **비맞춤형 광고만** 요청하며, 앱 추적 허용(ATT)을 요청하지 않으므로 다른 회사의 앱·웹사이트 활동을 추적하는 데 사용하지 않습니다. 자세한 내용은 [Google 개인정보처리방침](https://policies.google.com/privacy)과 [Google 광고 정책](https://policies.google.com/technologies/ads)을 참고하세요.
+앱은 **비맞춤형 광고만** 요청합니다. 앱 추적 허용(ATT)을 요청하지 않으므로, 이 정보는 다른 회사의 앱·웹사이트 활동을 추적하는 데 쓰이지 않습니다. 자세한 내용은 [Google 개인정보처리방침](https://policies.google.com/privacy)과 [Google 광고 정책](https://policies.google.com/technologies/ads)을 참고하세요.
 
-**광고 제거**: 설정의 '광고 제거'를 한 번 구입하면 광고와 광고 요청이 모두 중단됩니다. 결제는 Apple이 처리하며, 앱은 결제 정보에 접근하지 않습니다.
+**광고 제거**: BusCrew 설정의 '광고 제거'를 한 번 구입하면 광고와 광고 요청이 모두 중단됩니다.
 
-## 4. 기기 기능 사용
+## 6. 기기 기능 사용
 
-- **Face ID / 기기 암호**: 정산 화면을 보호하기 위해 사용합니다. 인증은 iOS가 처리하며, 앱은 얼굴 정보나 암호에 접근하지 않습니다.
-- **사진**: 시간표 사진 등록 시 사용자가 고른 사진에만 접근합니다.
-- **알림·알람**: 기상 및 출발 시간을 알려 드리기 위해 사용합니다. 알람은 기기 안에서만 예약됩니다.
+- **사진**: 사용자가 시스템 사진 선택 화면에서 직접 고른 사진만 앱이 받습니다. 사진 보관함 전체에는 접근하지 않습니다.
+- **Face ID / 기기 암호**: 정산 화면을 보호하는 데 사용합니다. 인증은 iOS가 처리하며, 앱은 얼굴 정보나 암호에 접근하지 않습니다.
+- **알림·알람**: 기상과 출발 시간을 알려 주는 데 사용합니다. 알람은 기기 안에서만 예약됩니다.
 
-## 5. 제3자 제공
+## 7. 제3자 제공 및 처리 위탁
 
-다음을 제외하고 사용자의 정보를 제3자에게 제공하지 않습니다.
+| 받는 곳 | 목적 | 정보 |
+|---|---|---|
+| OpenAI (미국) | 시간표 사진 분석 | 사용자가 고른 시간표 사진 |
+| Google (AdMob) | 광고 표시 | 5항의 광고 관련 정보 |
+| Apple | 기기 인증, 구입 처리 | App Attest, 앱 내 구입 |
 
-- Google AdMob: 광고 제공(3항)
-- OpenAI: 시간표 사진 분석(2항)
+위 경우를 제외하고 사용자의 정보를 제3자에게 제공하거나 판매하지 않습니다.
 
-## 6. 정보 삭제 요청
+## 8. 삭제 요청
 
-가족 공유는 앱에서 공유를 중지하면 바로 삭제됩니다. 그 밖의 정보 삭제를 원하시면 아래 메일로 요청해 주세요.
+- **가족 공유**: BusCrew 설정에서 가족 공유를 끄면 서버의 공유 정보가 즉시 삭제됩니다. 가족 앱에서는 '그만 보기'로 직접 나갈 수 있습니다.
+- **그 밖의 정보**: 서버에 저장된 노선 등록 정보나 이용 기록의 삭제를 원하시면 아래 이메일로 노선 번호와 등록 날짜를 알려 주세요. 확인 후 삭제합니다.
 
-## 7. 아동의 개인정보
+## 9. 아동의 개인정보
 
-앱은 아동을 대상으로 하지 않으며, 아동의 개인정보를 의도적으로 수집하지 않습니다.
+두 앱은 아동을 대상으로 하지 않으며, 아동의 개인정보를 의도적으로 수집하지 않습니다.
 
-## 8. 변경 및 문의
+## 10. 변경 및 문의
 
 이 방침이 바뀌면 이 페이지에 게시합니다. 문의는 [soolbe@gmail.com](mailto:soolbe@gmail.com)으로 연락해 주세요.
 
@@ -82,23 +106,61 @@ BusCrew(이하 '앱')와 가족용 앱 'BusCrew 가족'은 회원가입·로그�
 
 Effective date: December 12, 2026
 
-BusCrew and the companion app "BusCrew 가족" (BusCrew Family) have no account or login. Your work information is stored on your device, and is sent to the developer's server only when you use the features below.
+This policy applies to **BusCrew** (driver app) and **BusCrew Family** (family app). Neither app has accounts or logins. Work information stays on your device. It is sent to the BusCrew server only when you use one of these features:
 
-**On-device data.** Work settings (display name, route, shift type, order, days off), per-day changes, memos, vehicle numbers, alarm settings and pay-settlement settings are stored only on your device. Deleting the app deletes this data.
+- registering a route timetable from photos
+- downloading routes
+- family sharing
 
-**Data sent to our server.**
-- *Timetable photo registration:* the photos you select, the route number and an optional uploader name. Photos are sent to **OpenAI**'s API to read the timetable and are not stored on our server ([OpenAI Privacy Policy](https://openai.com/policies/privacy-policy)). After review, an approved timetable is offered to other users of the same route.
-- *Family sharing:* your display name, route and upcoming work schedule (shift, order, departure times, days off); memos and vehicle numbers only if you turn those options on. Only family members you invite can see it. The family app stores the label the family member chooses and when they last viewed the schedule. Stopping sharing deletes it immediately; shares not updated for **180 days** are deleted automatically.
-- *Device and purchase checks:* an Apple App Attest device key, used only to protect the server and apply usage limits; for timetable registration (available to Remove Ads purchasers), an Apple-signed purchase proof; the server stores only the transaction ID to apply daily limits and never receives payment details.
+**On-device data.** Work settings (display name, route, shift type, order, days off), per-day changes, memos, vehicle numbers, alarm and pay-settlement settings are stored only on your device unless you turn on family sharing. Deleting the app deletes this data.
 
-We use this data only for these purposes and never sell it or use it for advertising.
+**Timetable photos (BusCrew).** Users who bought "Remove Ads" can register a route timetable from photos. The app asks for your consent the first time.
 
-**Advertising.** The app shows banner ads from **Google AdMob**. Google may collect device information (model, OS version), an on-device identifier used for advertising, approximate location derived from your IP address, ad interactions and diagnostic data. The app requests **non-personalized ads only** and does not ask for App Tracking Transparency permission. See the [Google Privacy Policy](https://policies.google.com/privacy) and [how Google uses information from apps that use its services](https://policies.google.com/technologies/ads). A one-time "Remove Ads" purchase stops all ads and ad requests; payments are handled by Apple.
+- **Photo analysis.** Up to 4 photos you choose are sent through the BusCrew server to **OpenAI** (a US AI service) to read the timetable.
+  - The BusCrew server does not store the photos.
+  - OpenAI does not use API data for training and may keep it for up to 30 days for abuse monitoring.
+- **Analysis results** are kept for 24 hours so you can save them.
+- **Route registration.** When you save, the server keeps the timetable, bus counts per day, your display name and a device identifier.
+  - Once an administrator approves a timetable, other users can download it. Your name and device identifier are never shown.
+- **Purchase check.** The Apple-signed "Remove Ads" transaction is sent only to verify the purchase and enforce daily limits.
+- **Usage records.** Analysis requests are logged for abuse prevention and cost control: device identifier, route, time, photo count and AI usage.
 
-- **Face ID / device passcode** protects the settlement screen; authentication is handled by iOS.
-- **Photos** — the app accesses only the photos you select for timetable registration.
-- **Notifications / alarms** are scheduled on the device only.
+**Family sharing.**
 
-Apart from Google AdMob (advertising) and OpenAI (timetable photo analysis), we do not share your information with third parties. To request deletion of other data, email us. The app is not directed to children and does not knowingly collect children's personal information.
+- When a driver turns on family sharing, the server stores:
+  - the driver's display name and route
+  - the day-by-day schedule from last month to three months ahead
+  - memos and vehicle numbers only if those options are on
+- Family members join with an invite code that expires after 24 hours. Each family member provides:
+  - a display name
+  - the time they last viewed the schedule
+  - The family app keeps its access token in the device Keychain. The server stores only a hash of it.
+- Turning sharing off deletes the shared data immediately. Shares not updated for 180 days are deleted automatically.
 
-Changes to this policy will be posted on this page. Contact: [soolbe@gmail.com](mailto:soolbe@gmail.com)
+**Device attestation.** Apple App Attest is used to verify requests come from the genuine app. The resulting per-device key identifier is stored only to tell requests from the same device apart. It is never used for advertising or tracking.
+
+**Advertising.** Both apps show Google AdMob banner ads, which may collect the following:
+
+- device information and an on-device advertising identifier
+- approximate location from your IP address
+- ad interactions and diagnostics
+
+Only non-personalized ads are requested, and the apps do not request App Tracking Transparency permission. A one-time "Remove Ads" purchase in BusCrew stops all ads and ad requests.
+
+**Device features.**
+
+- **Photos.** Only photos you pick in the system photo picker are accessed.
+- **Face ID / passcode.** Protects the settlement screen. Authentication is handled by iOS.
+- **Alarms.** Scheduled on the device only.
+
+**Third parties.**
+
+- OpenAI (photo analysis)
+- Google AdMob (ads)
+- Apple (attestation, purchases)
+
+No information is sold or otherwise shared.
+
+**Deletion.** Turn off family sharing to delete shared data, or leave a share from the family app. To delete route registrations or usage records, email us with the route number and date.
+
+The apps are not directed to children. Changes to this policy will be posted on this page. Contact: [soolbe@gmail.com](mailto:soolbe@gmail.com)
