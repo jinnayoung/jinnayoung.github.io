@@ -6,13 +6,15 @@ author_profile: false
 share: false
 ---
 
-시행일: 2026년 12월 12일
+시행일: 2026년 12월 13일
 
 이 방침은 **BusCrew**(기사님 앱)와 **BusCrew 가족**(가족 앱)에 함께 적용됩니다. 두 앱 모두 회원가입·로그인이 없습니다. 근무 정보는 기본적으로 기기 안에만 저장되며, 사용자가 아래 기능을 직접 사용할 때만 해당 정보가 BusCrew 서버로 전송됩니다.
 
 - 사진으로 노선 시간표 등록
 - 노선 받기
 - 가족 공유
+
+이 밖에 BusCrew는 서비스 운영 현황을 파악하기 위해 앱 이용 현황(4항)을 서버로 보냅니다. 이름과 근무 일정은 포함되지 않습니다.
 
 ## 1. 기기에 저장되는 정보
 
@@ -26,10 +28,10 @@ share: false
 
 ## 2. 사진으로 노선 시간표 등록 (BusCrew)
 
-'광고 제거' 구입자는 버스 시간표 사진으로 노선 시간표를 등록할 수 있습니다. 처음 사용할 때 앱에서 동의를 받습니다.
+버스 시간표 사진으로 노선 시간표를 등록할 수 있습니다. 분석 전에 짧은 보상형 광고를 봅니다('광고 제거' 구입자는 제외). 처음 사용할 때 앱에서 동의를 받습니다.
 
 - **사진 분석**: 사용자가 고른 시간표 사진(최대 4장)은 BusCrew 서버를 거쳐 **OpenAI**(미국 AI 서비스)로 전송됩니다. OpenAI가 글자를 읽어 시간표로 바꿉니다.
-  - BusCrew 서버는 사진을 저장하지 않습니다.
+  - BusCrew 서버는 관리자가 읽은 시간표가 맞는지 확인하도록 사진을 **30일 동안 보관한 뒤 자동으로 삭제**합니다. 사진은 관리자만 볼 수 있으며 다른 사용자에게 공개되지 않습니다.
   - OpenAI는 API로 받은 데이터를 AI 학습에 사용하지 않습니다. 남용 방지를 위해 최대 30일 보관한 뒤 삭제할 수 있습니다([OpenAI 개인정보처리방침](https://openai.com/policies/privacy-policy)).
   - 얼굴이나 개인정보가 담긴 사진은 고르지 마세요.
 - **분석 결과**: 사용자가 저장할 수 있도록 서버에 24시간 보관한 뒤 삭제합니다.
@@ -37,8 +39,8 @@ share: false
   - 시간표, 요일별 운행 대수, 설정의 이름(별칭), 기기 식별값
   - 관리자가 확인해 승인한 노선의 시간표는 다른 사용자도 받을 수 있습니다. 이름과 기기 식별값은 공개되지 않습니다.
   - 등록한 노선은 관리자가 삭제하거나 사용자가 삭제를 요청할 때까지 보관됩니다.
-- **구입 확인**: 사진 분석을 요청할 때 '광고 제거' 거래 정보(Apple이 서명한 거래 내역)를 함께 보냅니다. 구입 여부 확인과 하루 사용량 제한에만 사용합니다. 결제는 Apple이 처리하며, 앱과 서버는 카드 등 결제 정보에 접근하지 않습니다.
-- **이용 기록**: 남용 방지와 비용 관리를 위해 분석 요청 기록을 보관합니다. 기기 식별값, 노선 번호, 시각, 사진 수, AI 사용량이 포함됩니다.
+- **이용 횟수**: 분석은 기기당 하루 3번까지 할 수 있습니다.
+- **이용 기록**: 남용 방지와 비용 관리를 위해 분석 요청 기록을 보관합니다. 기기 식별값, 노선 번호, 시각, 사진 수, AI 사용량, 분석 전 광고 시청 결과가 포함됩니다.
 
 ## 3. 가족 공유 (BusCrew · BusCrew 가족)
 
@@ -59,9 +61,14 @@ share: false
 
 서버를 보호하기 위해, 서버에 요청할 때 Apple의 App Attest로 정품 앱인지 확인합니다. 이때 만들어지는 기기별 키 식별값을 서버에 저장합니다. 이 값은 사진 분석, 노선 등록, 가족 공유 요청이 같은 기기에서 왔는지 구분하는 데만 쓰입니다. 광고나 추적에는 쓰이지 않습니다.
 
+**앱 이용 현황 (BusCrew)**: 앱을 열 때(최대 6시간에 한 번)와 보상형 광고를 본 뒤에 다음 정보를 기기별 무작위 식별값과 함께 서버로 보냅니다. 서비스 운영 현황(사용자 수, 앱 버전, 광고 시청)을 파악하는 데만 쓰이며, 이름과 근무 일정은 보내지 않습니다.
+
+- 앱 버전, 기종, iOS 버전, 설정한 노선 번호
+- '광고 제거' 구입 여부, 보상형 광고 시청 결과(끝까지 봄·중간에 닫음·불러오지 못함)와 시각
+
 ## 5. 광고 (Google AdMob)
 
-두 앱은 화면 하단에 Google AdMob 광고를 표시합니다. 광고를 표시하고 성과를 측정하기 위해 Google이 다음 정보를 수집할 수 있습니다.
+두 앱은 화면 하단에 Google AdMob 배너 광고를 표시하고, BusCrew는 사진 분석 전에 전체 화면 보상형 광고를 표시합니다. 광고를 표시하고 성과를 측정하기 위해 Google이 다음 정보를 수집할 수 있습니다.
 
 - 기기 정보(기종, OS 버전), 광고 식별에 필요한 기기 내 식별자
 - IP 주소로 추정한 대략적인 위치
@@ -69,7 +76,7 @@ share: false
 
 앱은 **비맞춤형 광고만** 요청합니다. 앱 추적 허용(ATT)을 요청하지 않으므로, 이 정보는 다른 회사의 앱·웹사이트 활동을 추적하는 데 쓰이지 않습니다. 자세한 내용은 [Google 개인정보처리방침](https://policies.google.com/privacy)과 [Google 광고 정책](https://policies.google.com/technologies/ads)을 참고하세요.
 
-**광고 제거**: BusCrew 설정의 '광고 제거'를 한 번 구입하면 광고와 광고 요청이 모두 중단됩니다.
+**광고 제거**: BusCrew 설정의 '광고 제거'를 한 번 구입하면 배너·보상형 광고와 광고 요청이 모두 중단됩니다.
 
 ## 6. 기기 기능 사용
 
@@ -104,7 +111,7 @@ share: false
 
 ## Privacy Policy (English)
 
-Effective date: December 12, 2026
+Effective date: December 13, 2026
 
 This policy applies to **BusCrew** (driver app) and **BusCrew Family** (family app). Neither app has accounts or logins. Work information stays on your device. It is sent to the BusCrew server only when you use one of these features:
 
@@ -112,18 +119,20 @@ This policy applies to **BusCrew** (driver app) and **BusCrew Family** (family a
 - downloading routes
 - family sharing
 
+BusCrew also sends app usage status (see "App usage status" below) so we can understand how the service is used. It never includes your name or work schedule.
+
 **On-device data.** Work settings (display name, route, shift type, order, days off), per-day changes, memos, vehicle numbers, alarm and pay-settlement settings are stored only on your device unless you turn on family sharing. Deleting the app deletes this data.
 
-**Timetable photos (BusCrew).** Users who bought "Remove Ads" can register a route timetable from photos. The app asks for your consent the first time.
+**Timetable photos (BusCrew).** You can register a route timetable from photos. A short rewarded ad is shown before each analysis (not for "Remove Ads" buyers). The app asks for your consent the first time.
 
 - **Photo analysis.** Up to 4 photos you choose are sent through the BusCrew server to **OpenAI** (a US AI service) to read the timetable.
-  - The BusCrew server does not store the photos.
+  - The BusCrew server keeps the photos for **30 days** so an administrator can check the result, then deletes them automatically. Only administrators can see them; they are never shown to other users.
   - OpenAI does not use API data for training and may keep it for up to 30 days for abuse monitoring.
 - **Analysis results** are kept for 24 hours so you can save them.
 - **Route registration.** When you save, the server keeps the timetable, bus counts per day, your display name and a device identifier.
   - Once an administrator approves a timetable, other users can download it. Your name and device identifier are never shown.
-- **Purchase check.** The Apple-signed "Remove Ads" transaction is sent only to verify the purchase and enforce daily limits.
-- **Usage records.** Analysis requests are logged for abuse prevention and cost control: device identifier, route, time, photo count and AI usage.
+- **Daily limit.** Up to 3 analyses per device per day.
+- **Usage records.** Analysis requests are logged for abuse prevention and cost control: device identifier, route, time, photo count, AI usage and the rewarded-ad result.
 
 **Family sharing.**
 
@@ -139,13 +148,18 @@ This policy applies to **BusCrew** (driver app) and **BusCrew Family** (family a
 
 **Device attestation.** Apple App Attest is used to verify requests come from the genuine app. The resulting per-device key identifier is stored only to tell requests from the same device apart. It is never used for advertising or tracking.
 
-**Advertising.** Both apps show Google AdMob banner ads, which may collect the following:
+**App usage status (BusCrew).** When the app is opened (at most once every 6 hours) and after a rewarded ad, the app sends the following with a random per-device identifier. It is used only to understand how the service is used (number of users, app versions, ad views). Your name and work schedule are never sent.
+
+- app version, device model, iOS version, selected route number
+- whether "Remove Ads" was purchased, rewarded-ad results (watched, closed early, failed to load) and their times
+
+**Advertising.** Both apps show Google AdMob banner ads, and BusCrew shows a full-screen rewarded ad before photo analysis. Ads may collect the following:
 
 - device information and an on-device advertising identifier
 - approximate location from your IP address
 - ad interactions and diagnostics
 
-Only non-personalized ads are requested, and the apps do not request App Tracking Transparency permission. A one-time "Remove Ads" purchase in BusCrew stops all ads and ad requests.
+Only non-personalized ads are requested, and the apps do not request App Tracking Transparency permission. A one-time "Remove Ads" purchase in BusCrew stops all banner and rewarded ads and ad requests.
 
 **Device features.**
 
