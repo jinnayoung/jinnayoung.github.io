@@ -6,9 +6,9 @@ author_profile: false
 share: false
 ---
 
-시행일: 2026년 12월 13일
+시행일: 2026년 12월 17일
 
-이 방침은 **BusCrew**(기사님 앱)와 **BusCrew 가족**(가족 앱)에 함께 적용됩니다. 두 앱 모두 회원가입·로그인이 없습니다. 근무 정보는 기본적으로 기기 안에만 저장되며, 사용자가 아래 기능을 직접 사용할 때만 해당 정보가 BusCrew 서버로 전송됩니다.
+이 방침은 **BusCrew**(기사님 앱)와 **BusCrew 가족**(가족 앱)에 함께 적용되며, iPhone(iOS)과 Android 앱 모두에 적용됩니다. 두 앱 모두 회원가입·로그인이 없습니다. 근무 정보는 기본적으로 기기 안에만 저장되며, 사용자가 아래 기능을 직접 사용할 때만 해당 정보가 BusCrew 서버로 전송됩니다.
 
 - 사진으로 노선 시간표 등록
 - 노선 받기
@@ -52,17 +52,22 @@ share: false
 - **가족 앱이 서버에 보내는 정보**:
   - 가족이 입력한 이름(예: 엄마)
   - 마지막으로 일정을 본 시각
-  - 가족 앱은 기기 안(키체인)에 접속용 토큰을 저장합니다. 서버에는 이 토큰을 알아볼 수 없게 바꾼 값(해시)만 저장됩니다.
+  - 가족 앱은 기기 안(iOS는 키체인, Android는 암호화된 앱 저장소)에 접속용 토큰을 저장합니다. 서버에는 이 토큰을 알아볼 수 없게 바꾼 값(해시)만 저장됩니다.
 - **볼 수 있는 사람**: 기사님이 초대한 가족만 볼 수 있습니다. 초대 코드는 24시간 뒤 만료됩니다. 기사님은 보는 가족을 언제든 내보낼 수 있습니다.
 - **보관 기간**: 기사님이 가족 공유를 끄면 서버의 일정과 가족 목록이 즉시 삭제됩니다. **180일 동안 갱신되지 않은 공유**도 자동으로 삭제됩니다.
 
-## 4. 기기 인증 (App Attest)
+## 4. 기기 인증 (App Attest · Play Integrity)
 
-서버를 보호하기 위해, 서버에 요청할 때 Apple의 App Attest로 정품 앱인지 확인합니다. 이때 만들어지는 기기별 키 식별값을 서버에 저장합니다. 이 값은 사진 분석, 노선 등록, 가족 공유 요청이 같은 기기에서 왔는지 구분하는 데만 쓰입니다. 광고나 추적에는 쓰이지 않습니다.
+서버를 보호하기 위해, 사진 분석·노선 등록·가족 공유를 요청할 때 정품 앱인지 확인합니다.
+
+- **iPhone**: Apple의 App Attest를 사용합니다. 이때 만들어지는 기기별 키 식별값을 서버에 저장합니다.
+- **Android**: Google의 Play Integrity API를 사용합니다. 앱이 Google에서 받은 확인 토큰을 서버가 Google에 보내 Google Play에서 설치한 정품 앱인지, 정상 기기인지 확인합니다. 확인 결과만 쓰고 토큰은 저장하지 않으며, 요청이 같은 기기에서 왔는지 구분하는 데는 앱이 만든 무작위 식별값을 씁니다.
+
+이 값들은 요청이 같은 기기에서 왔는지 구분하는 데만 쓰이며, 광고나 추적에는 쓰이지 않습니다.
 
 **앱 이용 현황 (BusCrew)**: 앱을 열 때(최대 6시간에 한 번)와 보상형 광고를 본 뒤에 다음 정보를 기기별 무작위 식별값과 함께 서버로 보냅니다. 서비스 운영 현황(사용자 수, 앱 버전, 광고 시청)을 파악하는 데만 쓰이며, 이름과 근무 일정은 보내지 않습니다.
 
-- 앱 버전, 기종, iOS 버전, 설정한 노선 번호
+- 앱 버전, 기종, OS 버전(iOS 또는 Android), 설정한 노선 번호
 - '광고 제거' 구입 여부, 보상형 광고 시청 결과(끝까지 봄·중간에 닫음·불러오지 못함)와 시각
 
 ## 5. 광고 (Google AdMob)
@@ -73,15 +78,15 @@ share: false
 - IP 주소로 추정한 대략적인 위치
 - 광고 노출·클릭 등 광고와의 상호작용, 오류 진단 정보
 
-앱은 **비맞춤형 광고만** 요청합니다. 앱 추적 허용(ATT)을 요청하지 않으므로, 이 정보는 다른 회사의 앱·웹사이트 활동을 추적하는 데 쓰이지 않습니다. 자세한 내용은 [Google 개인정보처리방침](https://policies.google.com/privacy)과 [Google 광고 정책](https://policies.google.com/technologies/ads)을 참고하세요.
+앱은 **비맞춤형 광고만** 요청합니다. iPhone에서는 앱 추적 허용(ATT)을 요청하지 않으며, Android에서도 맞춤 광고를 요청하지 않으므로, 이 정보는 다른 회사의 앱·웹사이트 활동을 추적하는 데 쓰이지 않습니다. 자세한 내용은 [Google 개인정보처리방침](https://policies.google.com/privacy)과 [Google 광고 정책](https://policies.google.com/technologies/ads)을 참고하세요.
 
 **광고 제거**: BusCrew 설정의 '광고 제거'를 한 번 구입하면 배너·보상형 광고와 광고 요청이 모두 중단됩니다.
 
 ## 6. 기기 기능 사용
 
 - **사진**: 사용자가 시스템 사진 선택 화면에서 직접 고른 사진만 앱이 받습니다. 사진 보관함 전체에는 접근하지 않습니다.
-- **Face ID / 기기 암호**: 정산 화면을 보호하는 데 사용합니다. 인증은 iOS가 처리하며, 앱은 얼굴 정보나 암호에 접근하지 않습니다.
-- **알림·알람**: 기상과 출발 시간을 알려 주는 데 사용합니다. 알람은 기기 안에서만 예약됩니다.
+- **Face ID·지문 / 기기 암호**: 정산 화면을 보호하는 데 사용합니다. 인증은 iOS 또는 Android가 처리하며, 앱은 얼굴·지문 정보나 암호에 접근하지 않습니다.
+- **알림·알람**: 기상과 출발 시간을 알려 주는 데 사용합니다. 알람은 기기 안에서만 예약됩니다. Android에서는 정확한 시각에 울리도록 '알람 및 리마인더' 권한을 쓰고, 기상 알람은 잠금 화면 위에 전체 화면으로 표시합니다.
 
 ## 7. 제3자 제공 및 처리 위탁
 
@@ -89,7 +94,8 @@ share: false
 |---|---|---|
 | OpenAI (미국) | 시간표 사진 분석 | 사용자가 고른 시간표 사진 |
 | Google (AdMob) | 광고 표시 | 5항의 광고 관련 정보 |
-| Apple | 기기 인증, 구입 처리 | App Attest, 앱 내 구입 |
+| Apple | 기기 인증, 구입 처리 (iPhone) | App Attest, 앱 내 구입 |
+| Google (Google Play) | 기기 인증, 구입 처리 (Android) | Play Integrity 확인 토큰, Google Play 결제 |
 
 위 경우를 제외하고 사용자의 정보를 제3자에게 제공하거나 판매하지 않습니다.
 
@@ -110,9 +116,9 @@ share: false
 
 ## Privacy Policy (English)
 
-Effective date: December 13, 2026
+Effective date: December 17, 2026
 
-This policy applies to **BusCrew** (driver app) and **BusCrew Family** (family app). Neither app has accounts or logins. Work information stays on your device. It is sent to the BusCrew server only when you use one of these features:
+This policy applies to **BusCrew** (driver app) and **BusCrew Family** (family app) on both iPhone (iOS) and Android. Neither app has accounts or logins. Work information stays on your device. It is sent to the BusCrew server only when you use one of these features:
 
 - registering a route timetable from photos
 - downloading routes
@@ -130,7 +136,6 @@ BusCrew also sends app usage status (see "App usage status" below) so we can und
 - **Analysis results** are kept for 24 hours so you can save them.
 - **Route registration.** When you save, the server keeps the timetable, bus counts per day, your display name and a device identifier.
   - Once an administrator approves a timetable, other users can download it. Your name and device identifier are never shown.
-- **Daily limit.** Up to 3 analyses per device per day.
 - **Usage records.** Analysis requests are logged for abuse prevention and cost control: device identifier, route, time, photo count, AI usage and the rewarded-ad result.
 
 **Family sharing.**
@@ -142,14 +147,14 @@ BusCrew also sends app usage status (see "App usage status" below) so we can und
 - Family members join with an invite code that expires after 24 hours. Each family member provides:
   - a display name
   - the time they last viewed the schedule
-  - The family app keeps its access token in the device Keychain. The server stores only a hash of it.
+  - The family app keeps its access token on the device (Keychain on iOS, encrypted app storage on Android). The server stores only a hash of it.
 - Turning sharing off deletes the shared data immediately. Shares not updated for 180 days are deleted automatically.
 
-**Device attestation.** Apple App Attest is used to verify requests come from the genuine app. The resulting per-device key identifier is stored only to tell requests from the same device apart. It is never used for advertising or tracking.
+**Device attestation.** Requests for photo analysis, route registration and family sharing are checked to come from the genuine app. On iPhone, Apple App Attest is used and the resulting per-device key identifier is stored. On Android, the Google Play Integrity API is used: the server sends the app's token to Google to confirm the app was installed from Google Play on a genuine device. Only the verdict is used and the token is not stored; a random app-generated identifier tells requests from the same device apart. These are never used for advertising or tracking.
 
 **App usage status (BusCrew).** When the app is opened (at most once every 6 hours) and after a rewarded ad, the app sends the following with a random per-device identifier. It is used only to understand how the service is used (number of users, app versions, ad views). Your name and work schedule are never sent.
 
-- app version, device model, iOS version, selected route number
+- app version, device model, OS version (iOS or Android), selected route number
 - whether "Remove Ads" was purchased, rewarded-ad results (watched, closed early, failed to load) and their times
 
 **Advertising.** Both apps show Google AdMob banner ads, and BusCrew shows a full-screen rewarded ad before photo analysis. Ads may collect the following:
@@ -158,19 +163,20 @@ BusCrew also sends app usage status (see "App usage status" below) so we can und
 - approximate location from your IP address
 - ad interactions and diagnostics
 
-Only non-personalized ads are requested, and the apps do not request App Tracking Transparency permission. A one-time "Remove Ads" purchase in BusCrew stops all banner and rewarded ads and ad requests.
+Only non-personalized ads are requested; the apps do not request App Tracking Transparency permission on iPhone or personalized ads on Android. A one-time "Remove Ads" purchase in BusCrew stops all banner and rewarded ads and ad requests.
 
 **Device features.**
 
 - **Photos.** Only photos you pick in the system photo picker are accessed.
-- **Face ID / passcode.** Protects the settlement screen. Authentication is handled by iOS.
-- **Alarms.** Scheduled on the device only.
+- **Face ID, fingerprint / passcode.** Protects the settlement screen. Authentication is handled by iOS or Android.
+- **Alarms.** Scheduled on the device only. On Android, the app uses the "Alarms & reminders" permission for exact times and shows the wake-up alarm full screen over the lock screen.
 
 **Third parties.**
 
 - OpenAI (photo analysis)
 - Google AdMob (ads)
-- Apple (attestation, purchases)
+- Apple (attestation and purchases on iPhone)
+- Google Play (Play Integrity attestation and Google Play billing on Android)
 
 No information is sold or otherwise shared.
 
