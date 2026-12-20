@@ -6,7 +6,7 @@ author_profile: false
 share: false
 ---
 
-시행일: 2026년 12월 17일
+시행일: 2026년 12월 20일
 
 이 방침은 **BusCrew**(기사님 앱)와 **BusCrew 가족**(가족 앱)에 함께 적용되며, iPhone(iOS)과 Android 앱 모두에 적용됩니다. 두 앱 모두 회원가입·로그인이 없습니다. 근무 정보는 기본적으로 기기 안에만 저장되며, 사용자가 아래 기능을 직접 사용할 때만 해당 정보가 BusCrew 서버로 전송됩니다.
 
@@ -14,7 +14,7 @@ share: false
 - 노선 받기
 - 가족 공유
 
-이 밖에 BusCrew는 서비스 운영 현황을 파악하기 위해 앱 이용 현황(4항)을 서버로 보냅니다. 이름과 근무 일정은 포함되지 않습니다.
+이 밖에 BusCrew는 서비스 운영 현황을 파악하기 위해 앱 이용 현황(4항)을 서버로 보내고, 두 앱은 앱을 개선하기 위해 사용 통계(4항)를 Google 애널리틱스로 보냅니다. 이름과 근무 일정은 포함되지 않습니다.
 
 ## 1. 기기에 저장되는 정보
 
@@ -70,6 +70,17 @@ share: false
 - 앱 버전, 기종, OS 버전(iOS 또는 Android), 설정한 노선 번호
 - '광고 제거' 구입 여부, 보상형 광고 시청 결과(끝까지 봄·중간에 닫음·불러오지 못함)와 시각
 
+**사용 통계 (BusCrew · BusCrew 가족)**: 어떤 화면과 기능이 쓰이는지 알고 앱을 개선하기 위해 **Google 애널리틱스 for Firebase**를 사용합니다.
+
+- **보내는 정보**:
+  - 본 화면(달력, 시간표, 설정, 정산 등)
+  - 기능을 쓴 기록과 결과: 첫 설정 완료, 날짜 수정 종류(휴무·연차·순번 등), 메모·차량번호 저장 여부, 알람 켜기·끄기와 알람 알림으로 앱을 연 것, 사진 분석 시작(사진 장수, 광고 시청 결과)·결과(성공 또는 실패 사유)·노선 등록 결과, '광고 제거' 구입·복원 결과, 정산 잠금 해제 성공 여부와 정산 설정 여부, 가족 초대 코드 만들기·공유·내보내기, 가족 앱 연결 결과
+  - 설정 상태: 기사님 앱·가족 앱 구분, 노선 번호, 알람·정산 사용 여부, '광고 제거' 구입 여부
+  - Google 애널리틱스가 자동으로 수집하는 정보: 앱 설치마다 만들어지는 무작위 식별값(앱 인스턴스 ID), 앱 버전, 기종, OS 버전, 언어, IP 주소로 추정한 국가·지역, 첫 실행·사용 시간
+- **보내지 않는 정보**: 이름, 날짜별 근무 일정, 메모와 차량번호 내용, 시급·급여 금액, 사진, 초대 코드
+- 광고 식별자(IDFA·광고 ID)는 수집하지 않고, 광고 개인화와 Google과의 데이터 공유 설정은 모두 끕니다. 통계는 집계해서만 보며, 광고나 다른 앱·웹사이트 활동 추적에는 쓰이지 않습니다.
+- Google 애널리틱스의 데이터 보관 기간(2개월)이 지나면 사용자별 기록은 삭제됩니다. 앱을 삭제했다가 다시 설치하면 새 식별값이 만들어져 이전 기록과 연결되지 않습니다. 자세한 내용은 [Google이 데이터를 사용하는 방법](https://policies.google.com/technologies/partner-sites)을 참고하세요.
+
 ## 5. 광고 (Google AdMob)
 
 두 앱은 화면 하단에 Google AdMob 배너 광고를 표시하고, BusCrew는 사진 분석 전에 전체 화면 보상형 광고를 표시합니다. 광고를 표시하고 성과를 측정하기 위해 Google이 다음 정보를 수집할 수 있습니다.
@@ -94,6 +105,7 @@ share: false
 |---|---|---|
 | OpenAI (미국) | 시간표 사진 분석 | 사용자가 고른 시간표 사진 |
 | Google (AdMob) | 광고 표시 | 5항의 광고 관련 정보 |
+| Google (Google 애널리틱스 for Firebase) | 사용 통계 | 4항의 사용 통계 정보 |
 | Apple | 기기 인증, 구입 처리 (iPhone) | App Attest, 앱 내 구입 |
 | Google (Google Play) | 기기 인증, 구입 처리 (Android) | Play Integrity 확인 토큰, Google Play 결제 |
 
@@ -116,7 +128,7 @@ share: false
 
 ## Privacy Policy (English)
 
-Effective date: December 17, 2026
+Effective date: December 20, 2026
 
 This policy applies to **BusCrew** (driver app) and **BusCrew Family** (family app) on both iPhone (iOS) and Android. Neither app has accounts or logins. Work information stays on your device. It is sent to the BusCrew server only when you use one of these features:
 
@@ -124,7 +136,7 @@ This policy applies to **BusCrew** (driver app) and **BusCrew Family** (family a
 - downloading routes
 - family sharing
 
-BusCrew also sends app usage status (see "App usage status" below) so we can understand how the service is used. It never includes your name or work schedule.
+BusCrew also sends app usage status (see "App usage status" below), and both apps send usage statistics to Google Analytics (see "Usage statistics" below) so we can understand how the service is used and improve the apps. Neither includes your name or work schedule.
 
 **On-device data.** Work settings (display name, route, shift type, order, days off), per-day changes, memos, vehicle numbers, alarm and pay-settlement settings are stored only on your device unless you turn on family sharing. Deleting the app deletes this data.
 
@@ -157,6 +169,17 @@ BusCrew also sends app usage status (see "App usage status" below) so we can und
 - app version, device model, OS version (iOS or Android), selected route number
 - whether "Remove Ads" was purchased, rewarded-ad results (watched, closed early, failed to load) and their times
 
+**Usage statistics (BusCrew and BusCrew Family).** Both apps use **Google Analytics for Firebase** to learn which screens and features are used.
+
+- **Sent:**
+  - screens viewed (calendar, timetable, settings, settlement and so on)
+  - feature use and its outcome: finishing first setup, the kind of day edit (day off, annual leave, order and so on), saving a memo or vehicle number, turning alarms on or off and opening the app from an alarm, starting a photo analysis (photo count, rewarded-ad result) and its result (success or failure reason), route registration result, "Remove Ads" purchase and restore results, settlement unlock success and whether settlement is set up, creating, sharing and revoking family invites, and the family app's join result
+  - settings state: driver or family app, route number, whether alarms and settlement are on, whether "Remove Ads" was purchased
+  - collected automatically by Google Analytics: a random per-install identifier (app instance ID), app version, device model, OS version, language, country and region estimated from your IP address, first open and engagement time
+- **Never sent:** your name, day-by-day schedule, memo and vehicle number text, hourly wage or pay amounts, photos, invite codes
+- Advertising identifiers (IDFA, Android advertising ID) are not collected, and ad personalization and data sharing with Google are turned off. Statistics are viewed only in aggregate and are never used for advertising or to track you across other apps or websites.
+- User-level records are deleted after the Google Analytics retention period (2 months). Reinstalling the app creates a new identifier that is not linked to earlier records. See [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites).
+
 **Advertising.** Both apps show Google AdMob banner ads, and BusCrew shows a full-screen rewarded ad before photo analysis. Ads may collect the following:
 
 - device information and an on-device advertising identifier
@@ -175,6 +198,7 @@ Only non-personalized ads are requested; the apps do not request App Tracking Tr
 
 - OpenAI (photo analysis)
 - Google AdMob (ads)
+- Google Analytics for Firebase (usage statistics)
 - Apple (attestation and purchases on iPhone)
 - Google Play (Play Integrity attestation and Google Play billing on Android)
 
