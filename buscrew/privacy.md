@@ -6,7 +6,7 @@ author_profile: false
 share: false
 ---
 
-시행일: 2026년 12월 20일
+시행일: 2026년 12월 22일
 
 이 방침은 **BusCrew**(기사님 앱)와 **BusCrew 가족**(가족 앱)에 함께 적용되며, iPhone(iOS)과 Android 앱 모두에 적용됩니다. 두 앱 모두 회원가입·로그인이 없습니다. 근무 정보는 기본적으로 기기 안에만 저장되며, 사용자가 아래 기능을 직접 사용할 때만 해당 정보가 BusCrew 서버로 전송됩니다.
 
@@ -78,18 +78,23 @@ share: false
   - 설정 상태: 기사님 앱·가족 앱 구분, 노선 번호, 알람·정산 사용 여부, '광고 제거' 구입 여부
   - Google 애널리틱스가 자동으로 수집하는 정보: 앱 설치마다 만들어지는 무작위 식별값(앱 인스턴스 ID), 앱 버전, 기종, OS 버전, 언어, IP 주소로 추정한 국가·지역, 첫 실행·사용 시간
 - **보내지 않는 정보**: 이름, 날짜별 근무 일정, 메모와 차량번호 내용, 시급·급여 금액, 사진, 초대 코드
-- 광고 식별자(IDFA·광고 ID)는 수집하지 않고, 광고 개인화와 Google과의 데이터 공유 설정은 모두 끕니다. 통계는 집계해서만 보며, 광고나 다른 앱·웹사이트 활동 추적에는 쓰이지 않습니다.
+- 사용 통계에는 광고 식별자(IDFA·광고 ID)를 수집하지 않고, 광고 개인화와 Google과의 데이터 공유 설정은 모두 끕니다. 통계는 집계해서만 보며, 광고나 다른 앱·웹사이트 활동 추적에는 쓰이지 않습니다. (광고에 쓰이는 정보는 5항을 보세요.)
 - Google 애널리틱스의 데이터 보관 기간(2개월)이 지나면 사용자별 기록은 삭제됩니다. 앱을 삭제했다가 다시 설치하면 새 식별값이 만들어져 이전 기록과 연결되지 않습니다. 자세한 내용은 [Google이 데이터를 사용하는 방법](https://policies.google.com/technologies/partner-sites)을 참고하세요.
 
 ## 5. 광고 (Google AdMob)
 
-두 앱은 화면 하단에 Google AdMob 배너 광고를 표시하고, BusCrew는 사진 분석 전에 전체 화면 보상형 광고를 표시합니다. 광고를 표시하고 성과를 측정하기 위해 Google이 다음 정보를 수집할 수 있습니다.
+두 앱은 화면 하단에 Google AdMob 배너 광고를 표시하고, BusCrew는 사진 분석 전에 전체 화면 보상형 광고를 표시합니다. 광고를 표시하고, 관심사에 맞는 광고(맞춤 광고)를 고르고, 성과를 측정하기 위해 Google이 다음 정보를 수집할 수 있습니다.
 
-- 기기 정보(기종, OS 버전), 광고 식별에 필요한 기기 내 식별자
+- 기기 정보(기종, OS 버전), 광고 식별자(iPhone의 IDFA·Android의 광고 ID)
 - IP 주소로 추정한 대략적인 위치
 - 광고 노출·클릭 등 광고와의 상호작용, 오류 진단 정보
 
-앱은 **비맞춤형 광고만** 요청합니다. iPhone에서는 앱 추적 허용(ATT)을 요청하지 않으며, Android에서도 맞춤 광고를 요청하지 않으므로, 이 정보는 다른 회사의 앱·웹사이트 활동을 추적하는 데 쓰이지 않습니다. 자세한 내용은 [Google 개인정보처리방침](https://policies.google.com/privacy)과 [Google 광고 정책](https://policies.google.com/technologies/ads)을 참고하세요.
+앱은 **맞춤 광고**를 요청합니다. Google은 광고 식별자로 다른 회사의 앱·웹사이트 활동과 연결해 관심사에 맞는 광고를 고를 수 있습니다.
+
+- **iPhone**: 앱이 처음에 '앱 추적 허용(ATT)'을 묻습니다. 허용한 경우에만 광고 식별자(IDFA)가 광고에 쓰입니다. 거부해도 앱은 똑같이 쓸 수 있으며, 이때 Google은 광고 식별자 없이 제한된 범위에서 광고를 고릅니다. 나중에 iPhone 설정 > 개인정보 보호 및 보안 > 추적에서 바꿀 수 있습니다.
+- **Android**: 광고 ID가 광고에 쓰입니다. 휴대전화 설정 > 개인정보 보호(또는 Google) > 광고에서 광고 ID를 삭제하거나 재설정할 수 있으며, 삭제하면 맞춤 광고에 쓰이지 않습니다.
+
+이름, 근무 일정, 급여 등 앱 안의 정보는 광고에 쓰이지 않습니다. 자세한 내용은 [Google 개인정보처리방침](https://policies.google.com/privacy)과 [Google 광고 정책](https://policies.google.com/technologies/ads)을 참고하세요.
 
 **광고 제거**: BusCrew 설정의 '광고 제거'를 한 번 구입하면 배너·보상형 광고와 광고 요청이 모두 중단됩니다.
 
@@ -128,7 +133,7 @@ share: false
 
 ## Privacy Policy (English)
 
-Effective date: December 20, 2026
+Effective date: December 22, 2026
 
 This policy applies to **BusCrew** (driver app) and **BusCrew Family** (family app) on both iPhone (iOS) and Android. Neither app has accounts or logins. Work information stays on your device. It is sent to the BusCrew server only when you use one of these features:
 
@@ -177,16 +182,21 @@ BusCrew also sends app usage status (see "App usage status" below), and both app
   - settings state: driver or family app, route number, whether alarms and settlement are on, whether "Remove Ads" was purchased
   - collected automatically by Google Analytics: a random per-install identifier (app instance ID), app version, device model, OS version, language, country and region estimated from your IP address, first open and engagement time
 - **Never sent:** your name, day-by-day schedule, memo and vehicle number text, hourly wage or pay amounts, photos, invite codes
-- Advertising identifiers (IDFA, Android advertising ID) are not collected, and ad personalization and data sharing with Google are turned off. Statistics are viewed only in aggregate and are never used for advertising or to track you across other apps or websites.
+- Usage statistics do not collect advertising identifiers (IDFA, Android advertising ID), and ad personalization and data sharing with Google are turned off for them (see "Advertising" for ads). Statistics are viewed only in aggregate and are never used for advertising or to track you across other apps or websites.
 - User-level records are deleted after the Google Analytics retention period (2 months). Reinstalling the app creates a new identifier that is not linked to earlier records. See [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites).
 
 **Advertising.** Both apps show Google AdMob banner ads, and BusCrew shows a full-screen rewarded ad before photo analysis. Ads may collect the following:
 
-- device information and an on-device advertising identifier
+- device information and advertising identifiers (IDFA on iPhone, advertising ID on Android)
 - approximate location from your IP address
 - ad interactions and diagnostics
 
-Only non-personalized ads are requested; the apps do not request App Tracking Transparency permission on iPhone or personalized ads on Android. A one-time "Remove Ads" purchase in BusCrew stops all banner and rewarded ads and ad requests.
+The apps request **personalized ads**. Google may link the advertising identifier with your activity in other companies' apps and websites to choose relevant ads.
+
+- **iPhone:** the app asks for App Tracking Transparency permission. The IDFA is used for ads only if you allow it. You can deny it and still use the app fully; you can change it later in Settings > Privacy & Security > Tracking.
+- **Android:** the advertising ID is used for ads. You can delete or reset it in your phone's settings (Privacy or Google > Ads).
+
+Information in the app, such as your name, schedule or pay, is never used for ads. A one-time "Remove Ads" purchase in BusCrew stops all banner and rewarded ads and ad requests.
 
 **Device features.**
 
