@@ -9,17 +9,25 @@ Tools I build and run.
 
 ### [1sec.tools](https://1sec.tools)
 
-Free browser tools that never upload your data. Everything runs 100% in your browser — no sign-up, no backend, and no file ever leaves your device.
+Free browser tools that never upload your data. Everything runs 100% in your browser — no sign-up, no backend, and no file ever leaves your device. **11 tools** and **9 practical guides**, in English, Korean and Japanese (78 static URLs).
 
 - **AI API Cost Calculator** — compare prompt costs across LLM APIs, including prompt caching
+- **Prompt Token Counter** — count characters, words and estimated tokens live, then compare LLM costs
 - **Image Compressor** — compress images and convert to WebP in the browser
 - **JSON / CSV / TS Tools** — format, convert, and inspect data
+- **Dev Toolkit** — UTM builder, regex tester and cron helper
 - **JWT Decoder** — decode and inspect tokens
 - **Diff Checker** — compare text and JSON side by side
 - **Regex Tester** — test patterns with a cheat sheet
 - **Cron Generator** — build and explain cron expressions
 - **.env ↔ YAML ↔ JSON** — convert configuration files
 - **SQL Formatter** — format and minify SQL
-- **Dev Toolkit** — a collection of small everyday utilities
+
+**Guides & sharing**
+
+- **9 practical guides** — LLM API cost and prompt caching, JWT security, WebP optimization, regex performance, cron in production, config validation in CI/CD, UTM naming, SQL style, and API response diffs. [Browse the guides →](https://1sec.tools/guides)
+- **URL-hash sharing** — share links keep tool inputs in the `#s=` URL fragment, which browsers never send to servers
+- **EN / KO / JA** — every page is pre-rendered at its own static path (`/ko/...`, `/ja/...`), 78 URLs in the sitemap
+- **Product Hunt** — [launched Dec 23, 2026](https://www.producthunt.com/products/1sec-tools?launch=1sec-tools)
 
 [Try 1sec.tools →](https://1sec.tools)
