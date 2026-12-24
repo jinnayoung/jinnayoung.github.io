@@ -6,12 +6,12 @@ author_profile: false
 share: false
 ---
 
-시행일: 2026년 12월 17일
+시행일: 2026년 12월 17일 · 개정일: 2026년 12월 24일 (오류 보고 Sentry → Firebase Crashlytics, 배너 광고 삭제 반영)
 
 이 방침은 iPhone(iOS) 게임 **뿅아일(Ppyong Isle)**에 적용됩니다. 뿅아일에는 회원가입·로그인이 없고, 별도의 게임 서버도 없습니다. 게임 진행 정보는 기기 안에만 저장됩니다. 앱 밖으로 나가는 정보는 아래 세 가지뿐입니다.
 
 - 익명 분석 (Google Analytics)
-- 오류 보고 (Sentry)
+- 크래시 보고 (Firebase Crashlytics)
 - 광고 (Google AdMob)
 
 ## 1. 기기에 저장되는 정보
@@ -31,19 +31,21 @@ share: false
 - 함께 보내는 정보: 앱이 처음 실행될 때 만든 무작위 식별값, 앱 버전, 게임 언어, 진행 중인 스테이지, 이벤트 발생 시각
 - 이름, 이메일, 전화번호, 광고 식별자(IDFA) 같은 개인 식별 정보는 보내지 않습니다.
 - 전송 과정에서 Google이 IP 주소를 처리할 수 있습니다.
-- **끄는 방법**: 게임 화면의 일시정지 버튼 → '익명 분석 보내기'를 끄면 분석과 오류 보고(3항)를 모두 보내지 않습니다.
+- **끄는 방법**: 게임 화면의 일시정지 버튼 → '익명 분석 보내기'를 끄면 분석과 크래시 보고(3항)를 모두 보내지 않습니다.
 
-## 3. 오류 보고 (Sentry)
+## 3. 크래시 보고 (Firebase Crashlytics)
 
-앱에서 오류가 생기면 원인을 찾기 위해 **Sentry**(미국 오류 수집 서비스)로 오류 보고를 보냅니다.
+앱이 비정상 종료(크래시)되면 원인을 찾기 위해 다음 실행 때 **Google Firebase Crashlytics**로 크래시 보고를 보냅니다.
 
-- 보내는 정보: 오류 내용, iOS 버전, 기기 종류(예: iPhone), 게임 언어, 진행 중인 스테이지
-- 이름, 연락처, 광고 식별자 같은 개인 식별 정보는 보내지 않습니다.
-- 2항의 '익명 분석 보내기'를 끄면 오류 보고도 보내지 않습니다.
+- 보내는 정보: 크래시가 난 코드 위치(스택 추적), 앱 버전, iOS 버전, 기기 모델, 게임 언어, 진행 중인 스테이지, Firebase가 앱 설치마다 만드는 무작위 식별값
+- 이름, 연락처, 광고 식별자(IDFA) 같은 개인 식별 정보는 보내지 않습니다. 크래시 정보는 광고에 쓰지 않습니다.
+- Firebase Analytics(Google 애널리틱스 for Firebase)는 쓰지 않습니다.
+- 크래시 보고는 Google이 약 90일 동안 보관한 뒤 삭제합니다.
+- 2항의 '익명 분석 보내기'를 끄면 크래시 보고도 보내지 않습니다.
 
 ## 4. 광고 (Google AdMob)
 
-뿅아일은 화면 하단에 **Google AdMob** 배너 광고를 표시하고, 보스를 처치한 뒤 사용자가 원하면 '광고 보고 골드 2배' 보상형 광고를 표시합니다. 광고를 표시하고 성과를 측정하기 위해 Google이 다음 정보를 수집할 수 있습니다.
+뿅아일은 **Google AdMob** 보상형 광고를 씁니다. 보스를 처치한 뒤 '광고 보고 골드 2배'나 선물 상자처럼 **사용자가 원할 때만** 광고를 보여 줍니다. 배너 광고는 없습니다. 광고를 표시하고 성과를 측정하기 위해 Google이 다음 정보를 수집할 수 있습니다.
 
 - 기기 정보(기종, OS 버전)
 - IP 주소로 추정한 대략적인 위치
@@ -65,14 +67,14 @@ share: false
 | 받는 곳 | 목적 | 정보 |
 |---|---|---|
 | Google (Analytics) | 게임 이용 분석 | 2항의 익명 분석 정보 |
-| Sentry (미국) | 오류 진단 | 3항의 오류 보고 |
+| Google (Firebase Crashlytics) | 크래시 진단 | 3항의 크래시 보고 |
 | Google (AdMob) | 광고 표시 | 4항의 광고 관련 정보 |
 
 위 경우를 제외하고 사용자의 정보를 제3자에게 제공하거나 판매하지 않습니다.
 
 ## 6. 삭제 요청
 
-뿅아일은 이름이나 연락처를 받지 않으므로, 분석·오류 정보를 특정 사용자와 연결할 수 없습니다.
+뿅아일은 이름이나 연락처를 받지 않으므로, 분석·크래시 정보를 특정 사용자와 연결할 수 없습니다.
 
 - 기기에 저장된 게임 정보는 앱을 삭제하거나 '저장 초기화'로 지울 수 있습니다.
 - 앱을 삭제하면 분석용 무작위 식별값도 함께 삭제되며, 다시 설치하면 새 값이 만들어집니다.
@@ -90,12 +92,12 @@ share: false
 
 ## Privacy Policy (English)
 
-Effective date: December 17, 2026
+Effective date: December 17, 2026 · Updated: December 24, 2026 (error reports moved from Sentry to Firebase Crashlytics; banner ads removed)
 
 This policy applies to the iPhone (iOS) game **Ppyong Isle (뿅아일)**. The game has no accounts, no logins and no game server. Your game progress stays on your device. Only the following leaves the app:
 
 - anonymous analytics (Google Analytics)
-- error reports (Sentry)
+- crash reports (Firebase Crashlytics)
 - advertising (Google AdMob)
 
 **On-device data.** Gold, level, experience, current island and stage, owned guns and upgrades, souvenir and codex records, and settings (language, sound, aim sensitivity, analytics on/off) are stored only on your device. Deleting the app or tapping "Reset save" on the pause screen deletes them.
@@ -105,11 +107,11 @@ This policy applies to the iPhone (iOS) game **Ppyong Isle (뿅아일)**. The ga
 - Sent with each event: a random identifier created on first launch, app version, game language, current stage and event time
 - Your name, email, phone number and advertising identifier (IDFA) are never sent.
 - Google may process your IP address in transit.
-- **To turn it off**, tap the pause button and turn off "Send anonymous analytics". This also stops error reports.
+- **To turn it off**, tap the pause button and turn off "Send anonymous analytics". This also stops crash reports.
 
-**Error reports (Sentry).** When an error occurs, a report is sent to **Sentry** (a US error-tracking service) to find the cause. It contains the error message, iOS version, device type (e.g. iPhone), game language and current stage, and no personal identifiers.
+**Crash reports (Firebase Crashlytics).** If the app crashes, a report is sent to **Google Firebase Crashlytics** on the next launch to find the cause. It contains where the crash happened (stack trace), app version, iOS version, device model, game language, current stage and a random per-install identifier created by Firebase. It never includes your name, contact details or advertising identifier, and it is not used for advertising. Firebase Analytics is not used. Google keeps crash reports for about 90 days.
 
-**Advertising (Google AdMob).** The game shows a Google AdMob banner at the bottom of the screen and, after a boss is defeated, an optional rewarded ad to double the boss gold. Google may collect:
+**Advertising (Google AdMob).** The game uses Google AdMob rewarded ads, shown **only when you choose to watch one** (for example to double the boss gold or open a gift box). There are no banner ads. Google may collect:
 
 - device information (model, OS version)
 - approximate location from your IP address
@@ -129,11 +131,11 @@ See the [Google Privacy Policy](https://policies.google.com/privacy) and [how Go
 **Third parties.**
 
 - Google Analytics (usage analytics)
-- Sentry (error diagnostics)
+- Google Firebase Crashlytics (crash diagnostics)
 - Google AdMob (ads)
 
 No information is sold or otherwise shared.
 
-**Deletion.** The game never collects your name or contact details, so analytics and error data cannot be linked to you. Deleting the app or using "Reset save" removes your game data, and deleting the app also removes the random analytics identifier.
+**Deletion.** The game never collects your name or contact details, so analytics and crash data cannot be linked to you. Deleting the app or using "Reset save" removes your game data, and deleting the app also removes the random analytics identifier.
 
 The game is not directed to children under 13. Changes to this policy will be posted on this page. Contact: [soolbe@gmail.com](mailto:soolbe@gmail.com)
