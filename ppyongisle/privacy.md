@@ -6,7 +6,7 @@ author_profile: false
 share: false
 ---
 
-시행일: 2026년 12월 17일 · 개정일: 2026년 12월 24일 (오류 보고 Sentry → Firebase Crashlytics, 배너 광고 삭제 반영)
+시행일: 2026년 12월 17일 · 개정일: 2026년 12월 24일 (오류 보고 Sentry → Firebase Crashlytics, 배너 광고 삭제, 성능 정보 항목 추가)
 
 이 방침은 iPhone(iOS) 게임 **뿅아일(Ppyong Isle)**에 적용됩니다. 뿅아일에는 회원가입·로그인이 없고, 별도의 게임 서버도 없습니다. 게임 진행 정보는 기기 안에만 저장됩니다. 앱 밖으로 나가는 정보는 아래 세 가지뿐입니다.
 
@@ -29,6 +29,7 @@ share: false
 게임을 개선하기 위해 플레이 흐름을 **Google Analytics 4**로 보냅니다. 예를 들어 처음 스코프를 연 시점, 첫 처치, 스테이지 클리어, 보상형 광고 시청 결과 같은 게임 이벤트입니다.
 
 - 함께 보내는 정보: 앱이 처음 실행될 때 만든 무작위 식별값, 앱 버전, 게임 언어, 진행 중인 스테이지, 이벤트 발생 시각
+- 성능 정보: 게임이 끊기는 기기를 찾아 고치기 위해, 플레이 중 몇 분마다 화면 속도(초당 프레임 수, 끊긴 횟수)와 함께 기기 모델(예: iPhone15,2), iOS 버전, 화면 주사율, 저전력 모드 여부, 기기 발열 상태를 보냅니다. 기기를 특정하는 고유번호는 포함하지 않습니다.
 - 이름, 이메일, 전화번호, 광고 식별자(IDFA) 같은 개인 식별 정보는 보내지 않습니다.
 - 전송 과정에서 Google이 IP 주소를 처리할 수 있습니다.
 - **끄는 방법**: 게임 화면의 일시정지 버튼 → '익명 분석 보내기'를 끄면 분석과 크래시 보고(3항)를 모두 보내지 않습니다.
@@ -92,7 +93,7 @@ share: false
 
 ## Privacy Policy (English)
 
-Effective date: December 17, 2026 · Updated: December 24, 2026 (error reports moved from Sentry to Firebase Crashlytics; banner ads removed)
+Effective date: December 17, 2026 · Updated: December 24, 2026 (error reports moved from Sentry to Firebase Crashlytics; banner ads removed; performance data added)
 
 This policy applies to the iPhone (iOS) game **Ppyong Isle (뿅아일)**. The game has no accounts, no logins and no game server. Your game progress stays on your device. Only the following leaves the app:
 
@@ -105,6 +106,7 @@ This policy applies to the iPhone (iOS) game **Ppyong Isle (뿅아일)**. The ga
 **Anonymous analytics (Google Analytics).** To improve the game, gameplay events are sent to **Google Analytics 4**, for example the first scope open, the first kill, stage clears and rewarded-ad results.
 
 - Sent with each event: a random identifier created on first launch, app version, game language, current stage and event time
+- Performance data: to find and fix devices where the game stutters, every few minutes of play we send the frame rate and stutter count together with the device model (for example iPhone15,2), iOS version, screen refresh rate, whether Low Power Mode is on and the device's thermal state. No identifier unique to your device is included.
 - Your name, email, phone number and advertising identifier (IDFA) are never sent.
 - Google may process your IP address in transit.
 - **To turn it off**, tap the pause button and turn off "Send anonymous analytics". This also stops crash reports.
