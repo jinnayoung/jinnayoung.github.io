@@ -6,9 +6,9 @@ author_profile: false
 share: false
 ---
 
-시행일: 2026년 12월 17일 · 개정일: 2026년 12월 24일 (오류 보고 Sentry → Firebase Crashlytics, 배너 광고 삭제, 성능 정보 항목 추가)
+시행일: 2026년 12월 17일 · 개정일: 2026년 12월 30일 (내 사진 사냥감 기능 추가)
 
-이 방침은 iPhone(iOS) 게임 **뿅아일(Ppyong Isle)**에 적용됩니다. 뿅아일에는 회원가입·로그인이 없고, 별도의 게임 서버도 없습니다. 게임 진행 정보는 기기 안에만 저장됩니다. 앱 밖으로 나가는 정보는 아래 세 가지뿐입니다.
+이 방침은 iPhone(iOS) 게임 **뿅아일(Ppyong Isle)**에 적용됩니다. 뿅아일에는 회원가입·로그인이 없고, 별도의 게임 서버도 없습니다. 게임 진행 정보는 기기 안에만 저장됩니다. 사진 기능에서 고른 사진도 기기 밖으로 나가지 않습니다(1-1항). 앱 밖으로 나가는 정보는 아래 세 가지뿐입니다.
 
 - 익명 분석 (Google Analytics)
 - 크래시 보고 (Firebase Crashlytics)
@@ -23,6 +23,16 @@ share: false
 - 언어, 소리, 조준 감도, 익명 분석 사용 여부 등 설정
 
 앱을 삭제하거나 일시정지 화면에서 '저장 초기화'를 누르면 위 정보가 삭제됩니다.
+
+## 1-1. 내 사진 사냥감
+
+설정의 '내 사진 사냥감'에서 사진을 고르면(최대 3장) 그 얼굴이 게임 속 사냥감 '얼굴몬'의 얼굴로 나옵니다.
+
+- 사진은 iPhone의 사진 선택 화면에서 **직접 고른 사진만** 읽습니다. 사진 보관함 전체에는 접근하지 않습니다.
+- 고른 사진에서 얼굴 위치를 찾고 그 부분만 작게 오리는 작업은 **기기 안에서** 합니다(Apple Vision). 얼굴을 알아보거나 사람을 식별하지는 않습니다.
+- 오린 얼굴 이미지는 **이 기기에만** 저장됩니다. 서버·분석(Google Analytics)·크래시 보고·광고(Google AdMob) 어디에도 보내지 않으며, iCloud 백업에도 포함하지 않습니다.
+- **지우는 방법**: 설정 → '내 사진 사냥감'에서 사진마다 삭제할 수 있고, 앱을 삭제해도 모두 지워집니다. ('저장 초기화'로는 사진이 지워지지 않습니다.)
+- 다른 사람의 사진은 그 사람의 동의를 받은 경우에만 등록해 주세요.
 
 ## 2. 익명 분석 (Google Analytics)
 
@@ -93,7 +103,7 @@ share: false
 
 ## Privacy Policy (English)
 
-Effective date: December 17, 2026 · Updated: December 24, 2026 (error reports moved from Sentry to Firebase Crashlytics; banner ads removed; performance data added)
+Effective date: December 17, 2026 · Updated: December 30, 2026 (added Photo Prey)
 
 This policy applies to the iPhone (iOS) game **Ppyong Isle (뿅아일)**. The game has no accounts, no logins and no game server. Your game progress stays on your device. Only the following leaves the app:
 
@@ -102,6 +112,8 @@ This policy applies to the iPhone (iOS) game **Ppyong Isle (뿅아일)**. The ga
 - advertising (Google AdMob)
 
 **On-device data.** Gold, level, experience, current island and stage, owned guns and upgrades, souvenir and codex records, and settings (language, sound, aim sensitivity, analytics on/off) are stored only on your device. Deleting the app or tapping "Reset save" on the pause screen deletes them.
+
+**Photo prey.** In Settings, you can pick up to 3 photos, and the face appears on an in-game prey called "Facemon". The game reads only the photos you pick in the iPhone photo picker, never your whole library. Finding and cropping the face happens on your device (Apple Vision); faces are not recognized or identified. The cropped image is stored only on this device. It is never sent to any server, analytics, crash reports or ads, and it is excluded from iCloud backup. You can delete each photo in Settings, and deleting the app removes them all ("Reset save" does not). Please add someone else's photo only with their permission.
 
 **Anonymous analytics (Google Analytics).** To improve the game, gameplay events are sent to **Google Analytics 4**, for example the first scope open, the first kill, stage clears and rewarded-ad results.
 
