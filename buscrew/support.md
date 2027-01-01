@@ -13,7 +13,7 @@ share: false
 
 앱 사용 중 문제가 있거나 제안할 내용이 있으면 이메일로 연락해 주세요.
 
-- 이메일: [soolbe@gmail.com](mailto:soolbe@gmail.com)
+- 이메일: [contact@jangnjin.com](mailto:contact@jangnjin.com)
 
 문의하실 때 사용 중인 iPhone 기종, iOS 버전, 앱 버전(설정 앱 > 일반 > iPhone 저장 공간 > BusCrew)을 함께 알려 주시면 빠르게 확인할 수 있습니다.
 
@@ -39,6 +39,6 @@ iPhone 설정 > BusCrew에서 알림(알람) 권한이 켜져 있는지, 앱 설
 
 BusCrew is a work-schedule calendar for bus drivers. You choose your route on first launch. It shows each day's shift order, morning/afternoon shift and departure times, sets wake-up and departure alarms, and estimates monthly pay.
 
-For questions or problems, contact [soolbe@gmail.com](mailto:soolbe@gmail.com).
+For questions or problems, contact [contact@jangnjin.com](mailto:contact@jangnjin.com).
 
 [Privacy Policy](/buscrew/privacy/)

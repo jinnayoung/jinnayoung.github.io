@@ -6,7 +6,7 @@ author_profile: false
 share: false
 ---
 
-**BusCrew(버스크루)**는 버스 기사님과 가족을 위한 근무표 앱입니다. 개발·운영: **Jangnjin**
+**BusCrew(버스크루)**는 버스 기사님과 가족을 위한 근무표 앱입니다. 개발·운영: **장엔진 (Jangnjin)**
 
 ## 앱
 
@@ -38,8 +38,8 @@ Android 앱은 준비 중입니다.
 
 - [지원 및 자주 묻는 질문](/buscrew/support/)
 - [개인정보 처리방침](/buscrew/privacy/)
-- 문의: [soolbe@gmail.com](mailto:soolbe@gmail.com)
+- 문의: [contact@jangnjin.com](mailto:contact@jangnjin.com)
 
 ---
 
-**BusCrew** is a work-schedule app for bus drivers and their families, developed by **Jangnjin**. The driver app shows daily shifts, departure times, alarms and estimated pay; the family app shows the schedule a driver chooses to share. Contact: [soolbe@gmail.com](mailto:soolbe@gmail.com)
+**BusCrew** is a work-schedule app for bus drivers and their families, developed by **Jangnjin (장엔진)**. The driver app shows daily shifts, departure times, alarms and estimated pay; the family app shows the schedule a driver chooses to share. Contact: [contact@jangnjin.com](mailto:contact@jangnjin.com)

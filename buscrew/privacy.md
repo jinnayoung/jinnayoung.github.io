@@ -6,13 +6,16 @@ author_profile: false
 share: false
 ---
 
-시행일: 2026년 12월 22일
+시행일: 2027년 1월 1일
+
+운영자: 장엔진 (Jangnjin) · 문의: [contact@jangnjin.com](mailto:contact@jangnjin.com)
 
 이 방침은 **BusCrew**(기사님 앱)와 **BusCrew 가족**(가족 앱)에 함께 적용되며, iPhone(iOS)과 Android 앱 모두에 적용됩니다. 두 앱 모두 회원가입·로그인이 없습니다. 근무 정보는 기본적으로 기기 안에만 저장되며, 사용자가 아래 기능을 직접 사용할 때만 해당 정보가 BusCrew 서버로 전송됩니다.
 
 - 사진으로 노선 시간표 등록
 - 노선 받기
 - 가족 공유
+- 실시간 운행 보기 (노선 번호만 보내며, 개인 정보는 보내지 않습니다)
 
 이 밖에 BusCrew는 서비스 운영 현황을 파악하기 위해 앱 이용 현황(4항)을 서버로 보내고, 두 앱은 앱을 개선하기 위해 사용 통계(4항)를 Google 애널리틱스로 보냅니다. 이름과 근무 일정은 포함되지 않습니다.
 
@@ -137,19 +140,22 @@ share: false
 
 ## 10. 변경 및 문의
 
-이 방침이 바뀌면 이 페이지에 게시합니다. 문의는 [soolbe@gmail.com](mailto:soolbe@gmail.com)으로 연락해 주세요.
+이 방침이 바뀌면 이 페이지에 게시합니다. 문의는 [contact@jangnjin.com](mailto:contact@jangnjin.com)으로 연락해 주세요.
 
 ---
 
 ## Privacy Policy (English)
 
-Effective date: December 22, 2026
+Effective date: January 1, 2027
+
+Operator: Jangnjin (장엔진) · Contact: [contact@jangnjin.com](mailto:contact@jangnjin.com)
 
 This policy applies to **BusCrew** (driver app) and **BusCrew Family** (family app) on both iPhone (iOS) and Android. Neither app has accounts or logins. Work information stays on your device. It is sent to the BusCrew server only when you use one of these features:
 
 - registering a route timetable from photos
 - downloading routes
 - family sharing
+- viewing live bus locations (only the route number is sent, no personal information)
 
 BusCrew also sends app usage status (see "App usage status" below), and both apps send usage statistics to Google Analytics (see "Usage statistics" below) so we can understand how the service is used and improve the apps. Neither includes your name or work schedule.
 
@@ -229,4 +235,4 @@ No information is sold or otherwise shared.
 
 **Deletion.** Turn off family sharing to delete shared data, or leave a share from the family app. To delete route registrations or usage records, email us with the route number and date.
 
-The apps are not directed to children. Changes to this policy will be posted on this page. Contact: [soolbe@gmail.com](mailto:soolbe@gmail.com)
+The apps are not directed to children. Changes to this policy will be posted on this page. Contact: [contact@jangnjin.com](mailto:contact@jangnjin.com)
